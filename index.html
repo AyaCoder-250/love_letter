@@ -1,0 +1,238 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Vintage Love Letter for Imad</title>
+<style>
+  body {
+    margin: 0;
+    background: #2b1e0f; /* dark vintage background */
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-direction: column;
+    height: 100vh;
+    overflow: hidden;
+    font-family: 'Georgia', serif;
+    color: #3a1e0f;
+  }
+
+  /* Envelope */
+  .envelope-container {
+    perspective: 1000px;
+    margin-bottom: 20px;
+  }
+  .envelope {
+    width: 300px;
+    height: 180px;
+    background: #8b5e3c; /* brown vintage */
+    border-radius: 10px;
+    position: relative;
+    transform-style: preserve-3d;
+    transition: transform 1s ease;
+    box-shadow: 0 0 20px rgba(139,94,60,0.5);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    font-size: 2em;
+    color: white;
+  }
+  .envelope::before {
+    content: '';
+    position: absolute;
+    width: 100%;
+    height: 100%;
+    background: #6b4027; /* flap darker brown */
+    top: 0;
+    left: 0;
+    transform-origin: top;
+    transform: rotateX(0deg);
+    border-top-left-radius: 10px;
+    border-top-right-radius: 10px;
+    transition: transform 1s ease;
+  }
+  .envelope.open::before {
+    transform: rotateX(-180deg);
+    opacity: 0;
+  }
+
+  /* Vintage card/letter */
+  #letter {
+    position: absolute;
+    width: 320px;
+    max-width: 90%;
+    height: 60vh;
+    padding: 30px;
+    background: #f3e2c7; /* parchment color */
+    color: #3a1e0f;
+    border-radius: 15px;
+    display: none;
+    overflow-y: auto;
+    box-shadow: 0 0 30px rgba(0,0,0,0.3);
+    z-index: 1;
+    font-size: 1.1em;
+    line-height: 1.6em;
+    border: 2px solid #d1bfa0;
+  }
+
+  #letter::-webkit-scrollbar {
+    width: 8px;
+  }
+  #letter::-webkit-scrollbar-track {
+    background: #f3e2c7;
+    border-radius: 10px;
+  }
+  #letter::-webkit-scrollbar-thumb {
+    background: #8b5e3c;
+    border-radius: 10px;
+  }
+
+  /* Hearts animation */
+  .heart {
+    position: absolute;
+    width: 15px;
+    height: 15px;
+    background: #ff6b81;
+    transform: rotate(-45deg);
+    animation: float 4s linear infinite;
+  }
+  .heart:before,
+  .heart:after {
+    content: "";
+    position: absolute;
+    width: 15px;
+    height: 15px;
+    background: #ff6b81;
+    border-radius: 50%;
+  }
+  .heart:before { top: -7.5px; left: 0; }
+  .heart:after { left: 7.5px; top: 0; }
+
+  @keyframes float {
+    0% { transform: translateY(0) rotate(-45deg); opacity: 1; }
+    100% { transform: translateY(-400px) rotate(-45deg); opacity: 0; }
+  }
+
+  /* Confetti */
+  .confetti {
+    position: absolute;
+    width: 8px;
+    height: 8px;
+    opacity: 0.8;
+    animation: confetti-fall 3s linear infinite;
+  }
+  @keyframes confetti-fall {
+    0% { transform: translateY(0) rotate(0deg); opacity: 1; }
+    100% { transform: translateY(600px) rotate(360deg); opacity: 0; }
+  }
+
+  /* Button */
+  #openButton {
+    padding: 12px 25px;
+    background: #b5a260;
+    color: #fff;
+    border: none;
+    border-radius: 8px;
+    font-size: 1.2em;
+    cursor: pointer;
+    transition: background 0.3s;
+    margin-top: 20px;
+  }
+  #openButton:hover {
+    background: #6b4027;
+  }
+</style>
+</head>
+<body>
+
+<div class="envelope-container">
+  <div class="envelope" id="envelope">💌</div>
+</div>
+
+<button id="openButton">Open</button>
+
+<audio id="music" loop>
+    <source src="https://www.bensound.com/bensound-music/bensound-piano.mp3" type="audio/mpeg">
+  </audio>
+
+<div id="letter"></div>
+<script>
+const envelope = document.getElementById('envelope');
+const letter = document.getElementById('letter');
+const music = document.getElementById('music');
+const button = document.getElementById('openButton');
+
+const message = `
+You told me today why I love you.
+And honestly, the answer is simple:
+Because nothing has ever felt more real than you💖
+
+Being with you feels like coming home after a long, exhausting day
+You’re where my heart finds peace,
+
+Loving you wasn’t something I decided to do.
+It wasn’t planned — it just happened.
+Like breathing, like blinking
+
+One day, I simply realized… I already loved you.
+Deeply. Entirely.
+And from that moment on, there was no turning back.
+
+Because you make me feel special, loved.
+You respect me, protect me, understand me, and accept all of me — even my dark side(my sex side
+ , i watch BDSM in a soft way, 
+ i love Watch pussy licking and i want to try it, erotic sex, lesbien i just like watching).
+
+I love the way you look at things, your intelligence, your style, your smile, your touch…
+(and I miss you so badly) — your voice, your presence, everything about you.
+
+And I’m serious — my love is real.
+I don’t want to be just a simple girl to you, or just a girlfriend, or just an S,
+I want to be closer to you — like a second heart, your safe zone.
+I don’t just want to give you love or sex; I want to give you happiness, trust, respect, support —
+a connection no one can ever break.
+
+You know, Imad,
+every morning when I wake up, the first thing I do is check my phone,
+hoping there’s a message from you… or even a call.
+And I wish I were there, lying next to you.
+
+I told you once — you’re my soulmate, no matter what.
+We argue — I still love you.
+You’re mad or upset with me — I still LOVE YOU.`;
+
+// Hearts
+function createHeart() {
+  const heart = document.createElement('div');
+  heart.classList.add('heart');
+  heart.style.left = Math.random() * window.innerWidth + 'px';
+  heart.style.animationDuration = 3 + Math.random() * 3 + 's';
+  heart.style.width = heart.style.height = 10 + Math.random() * 15 + 'px';
+  document.body.appendChild(heart);
+  setTimeout(() => heart.remove(), 4000);
+}
+
+// Confetti
+function createConfetti() {
+  const confetti = document.createElement('div');
+  confetti.classList.add('confetti');
+  confetti.style.left = Math.random() * window.innerWidth + 'px';
+  confetti.style.background = `hsl(${Math.random()*360}, 70%, 60%)`;
+  document.body.appendChild(confetti);
+  setTimeout(() => confetti.remove(), 3000);
+}
+
+// Open envelope and show letter
+button.addEventListener('click', () => {
+  envelope.classList.add('open');
+  letter.style.display = 'block';
+  music.play();
+  setInterval(createHeart, 400);
+  setInterval(createConfetti, 300);
+  letter.textContent = message;
+});
+</script>
+
+</body>
+</html>
